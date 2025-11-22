@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LinkUP</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen">
+  <header class="bg-white shadow p-4 flex justify-between items-center">
+    <h1 class="text-xl font-bold">LinkUP</h1>
+    <div>
+      <span id="userGreeting" class="mr-4 font-medium"></span>
+      <button id="logoutBtn" class="bg-red-500 text-white px-3 py-1 rounded hover:bg-red-600">Logout</button>
+    </div>
+  </header>
+
+  <main class="p-4 max-w-2xl mx-auto">
+   
+    <div class="bg-white p-4 rounded shadow mb-6">
+      <textarea id="postText" placeholder="What's on your mind?" class="w-full border p-2 rounded mb-2"></textarea>
+      <input type="file" id="postImage" class="mb-2">
+      <button id="postBtn" class="bg-blue-500 text-white py-2 px-4 rounded hover:bg-blue-600">Post</button>
+    </div>
+
+
+    <div id="feed" class="space-y-4"></div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
